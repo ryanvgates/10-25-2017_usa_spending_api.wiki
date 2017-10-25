@@ -12,9 +12,9 @@ It would look like the below screenshot.
 
 The award represents the transaction from a government agency to a third party. In this case, there is an awarding_agency and a funding_agency. The organization receiving the award is the recipient.
 
-# recipient
+# recipients
 
-You can get a list of the awards by making the following request in Postman.
+You can get a list of the recipients by making the following request in Postman.
 
     https://api.usaspending.gov/api/v1/references/recipients/
 
