@@ -1,6 +1,6 @@
 It's important to understand the high level concepts that the [USA Spending API](https://api.usaspending.gov/) deals with.
 
-## Awards
+# Awards
 
 You can get a list of the awards by making the following request in Postman.
 
@@ -8,4 +8,4 @@ You can get a list of the awards by making the following request in Postman.
 
 It would look like the below screenshot.
 
-<img src="../../blob/master/images/Getting_Awards_Endpoint_2017-10-24 22-32-25.png" alt="Postman Screenshot"></img>
+<img src="../blob/master/images/Getting_Awards_Endpoint_2017-10-24 22-32-25.png" alt="Postman Screenshot"></img>
