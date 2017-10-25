@@ -12,10 +12,6 @@ It would look like the below screenshot.
 
 The award represents the transaction from a government agency to a third party. In this case, there is an awarding_agency and a funding_agency. The organization receiving the award is the recipient.
 
-# awarding_agency
-
-# funding_agency
-
 # recipient
 
 You can get a list of the awards by making the following request in Postman.
