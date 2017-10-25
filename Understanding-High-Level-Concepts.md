@@ -8,4 +8,4 @@ You can get a list of the awards by making the following request in Postman.
 
 It would look like the below screenshot.
 
-![Postman Screenshot]()
+![Postman Screenshot](../../images/Getting_Awards_Endpoint_2017-10-24 22-32-25.png)
