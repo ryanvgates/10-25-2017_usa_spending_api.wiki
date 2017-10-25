@@ -1,0 +1,13 @@
+# Understanding High Level Concepts
+
+It's important to understand the high level concepts that the [USA Spending API](https://api.usaspending.gov/) deals with.
+
+## Awards
+
+You can get a list of the awards by making the following request in Postman.
+
+    https://api.usaspending.gov/api/v1/awards/
+
+It would look like the below screenshot.
+
+![Postman Screenshot]()
