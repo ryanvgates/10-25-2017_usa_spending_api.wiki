@@ -5,6 +5,12 @@ by Christina Ho & Kaitlin Devine](https://blog.policyinsights.us/hidden-treasure
 
 # Prerequisites
 
+You'll need the following to complete this tutorial successfully.
+1. [Chrome](https://www.google.com/intl/en/chrome/browser/desktop/index.html)
+1. [Postman Chrome Extension](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
+
+It's worth noting that other tools can be used. I am using this one since it's easy to learn and available on most platforms (Windows, Linux and Mac).
+
 # Steps
 
 ## Step 1
