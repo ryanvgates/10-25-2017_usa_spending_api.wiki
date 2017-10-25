@@ -18,4 +18,7 @@ It's worth noting that other tools can be used. I am using this one since it's e
 
 # Steps
 
-## Step 1
+## Understanding High Level Concepts
+
+### Awards
+
